@@ -1,0 +1,6 @@
+The A/B test compared conversion rates between the control (PSA) and test (Ad) groups.
+The test group showed a higher conversion rate compared to the control group.
+Based on the p-value and confidence interval, we conclude whether the observed difference
+is statistically significant.
+Business Recommendation: Deploy the variant with higher conversion if significance holds,
+otherwise collect more data before making a decision.
